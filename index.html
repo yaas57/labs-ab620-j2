@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labs J2 AB-620</title>
+<meta name="claude:search" content="Page d'accueil des deux labs supplémentaires du jour 2 de la formation AB-620 sur Copilot Studio : sources et serveur MCP, puis sous-assistants et computer use. Deux cartes mènent aux guides pas à pas interactifs, avec la progression de chaque lab. Équivalent d'un sommaire de travaux pratiques.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f8f8,#0f1718);--card:light-dark(#fff,#172224);--ink:light-dark(#16211f,#e6eeec);--mute:light-dark(#5b6b68,#9fb1ad);--line:light-dark(#dfe7e5,#2a3a3c);--teal:#0f7c78;--teal2:light-dark(#e3f2f0,#16302f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+main{max-width:980px;margin:auto;padding:36px 16px 60px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;margin:0 0 10px}
+p.lead{color:var(--mute);max-width:640px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:border-color .2s}
+a.card:hover,a.card:focus-visible{border-color:var(--teal);outline:none}
+.tag{display:inline-block;background:var(--teal2);color:var(--teal);border-radius:20px;padding:2px 10px;font-size:13px;font-weight:600}
+a.card h2{font-size:22px;margin:10px 0 6px}
+a.card p{margin:0 0 12px;color:var(--mute)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--teal)}
+.st{font-size:13px;color:var(--mute);margin-top:6px}
+.go{display:inline-block;margin-top:14px;background:var(--teal);color:#fff;border-radius:9px;padding:10px 16px;font-weight:600}
+.note{margin-top:26px;padding:12px 16px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:15px}
+code{font-family:Consolas,ui-monospace,monospace;background:var(--teal2);padding:1px 5px;border-radius:4px}
+@media(prefers-reduced-motion:reduce){a.card{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Labs supplémentaires du jour 2</h1>
+<p class="lead">Deux labs à faire après les labs officiels, dans l'environnement du lab. Chaque étape se coche, chaque capture montre où cliquer, chaque texte se copie d'un clic.</p>
+<div class="grid">
+ <a class="card" href="lab1.html" data-key="lab1j2-v1" data-total="62">
+  <span class="tag">Lab 1 J2 · 50 min</span>
+  <h2>Sources et serveur MCP</h2>
+  <p>Un agent d'accueil qui répond depuis une charte, un site web, un dossier SharePoint et le serveur MCP Microsoft Learn.</p>
+  <div class="bar"><i></i></div><div class="st">Pas commencé</div>
+  <span class="go">Ouvrir le lab</span>
+ </a>
+ <a class="card" href="lab2.html" data-key="lab2j2-v1" data-total="96">
+  <span class="tag">Lab 2 J2 · 90 min</span>
+  <h2>Sous-assistants et computer use</h2>
+  <p>Un agent qui aiguille vers deux sous-assistants, publié sur un site web, puis un agent Standard qui lit un site web avec un vrai navigateur.</p>
+  <div class="bar"><i></i></div><div class="st">Pas commencé</div>
+  <span class="go">Ouvrir le lab</span>
+ </a>
+</div>
+<div class="note">Fichier nécessaire aux deux labs : <code>charte-accueil-hexa.pdf</code>, dans le dossier partagé par le formateur. Enregistrez-le dans <b>Téléchargements</b> de la machine du lab.</div>
+</main>
+<script>
+{
+document.querySelectorAll("a.card").forEach(a=>{let n=0;try{n=Object.keys(JSON.parse(localStorage.getItem(a.dataset.key)||"{}")).length}catch(e){}const t=+a.dataset.total;if(n){a.querySelector(".bar i").style.width=Math.min(100,100*n/t)+"%";a.querySelector(".st").textContent=n+" / "+t+" étapes faites";a.querySelector(".go").textContent="Reprendre le lab"}});
+}
+</script>
+</body>
+</html>
